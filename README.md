@@ -1,6 +1,10 @@
-🥛 Dairies Berries - Landing Page/Email Newsletter interactiv
+Dairies Berries - Landing Page/Email Newsletter interactiv
 
 Link: https://cristian-tr.github.io/Email-Newsletter/ 
+
+🥛 Interactive Newsletter & Digital Marketing
+    Dairies Berries - Produse lactate naturale cu fructe de pădure
+    Drone Delivery Concept
 
 📈 Rezultate Audit Lighthouse
 
@@ -16,7 +20,10 @@ Developer Tools (Audit și optimizare) 📊
 
 🖥️>💻>📱 Responsive web design (RWD): Am proiectat un design adaptabil pe orice dispozitiv.
 
-Testat pe modurile white/dark pe mai multe browser-e bazate pe Chromium engine.
+🔍 Configurare SEO & GEO: Structură tag-uri pentru indexarea cu prioritate la cautarea in motoarul browser-ului.
+Testat in modurile white/dark pe mai multe browser-e.
+
+🌓 Testat pe modurile white/dark pe mai multe browser-e bazate pe Chromium engine.
 
 🖼️ Imagini de Nouă Generație: Toate resursele grafice au fost convertite în format WebP pentru o încărcare instantanee, reducând dimensiunea fișierelor cu peste 80%.
 
