@@ -68,12 +68,14 @@
 
 
     <header class="header-cta">
-        <img src="./1.webp" alt="Bairies Berries Banner" class="cta-img" width="1250" height="730" fetchpriority="high">
+        <img src="./1.webp" alt="Dairies Berries Banner" class="cta-img" width="1250" height="730" fetchpriority="high">
         <div class="cta-overlay">
             <div class="cta-container">
                 <h1>DAIRIES BERRIES</h1>
                 <h2>NATURAL PRODUCTS</h2>
                 <h3 class="drone-title">DRONE DELIVERY</h3>
+                <p class="text-white small mb-3 px-2">Hello, Berry Lover! Freshly picked from our mountain farm &amp;
+                    delivered to your door in minutes.</p>
 
                 <button class="btn-our-products"
                     onclick="alert('Acesta este un site demo! Nu se pot trimite comenzi!')">
@@ -214,6 +216,28 @@
             </div>
         </section>
 
+        <!-- ==================== NEWSLETTER PROMO CODE BOX ==================== -->
+        <section id="promo-box" class="container my-5">
+            <div class="card bg-light text-dark border border-info border-2 rounded-4 shadow-lg mx-auto"
+                style="max-width: 720px;">
+                <div class="card-body text-center p-4">
+                    <span class="badge bg-info text-dark text-uppercase mb-2">Subscriber Exclusive</span>
+                    <h3 class="fw-bold mb-2">GET 20% OFF + FREE DRONE DELIVERY</h3>
+                    <p class="text-white-50 text-center small mb-3">Use your weekly newsletter voucher at checkout. Valid until
+                        Sunday
+                        midnight!</p>
+                    <div
+                        class="d-inline-flex align-items-center justify-content-center gap-2 bg-black border border-secondary rounded-3 px-3 py-2">
+                        <code id="promoCodeText" class="fs-5 fw-bold text-warning">FRESHDRONE20</code>
+                        <button id="copyPromoBtn" type="button" class="btn btn-sm btn-outline-info fw-bold"
+                            onclick="navigator.clipboard?.writeText('FRESHDRONE20'); this.textContent='COPIED! ✓'; this.classList.replace('btn-outline-info','btn-success');">
+                            COPY CODE
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="row text-center" id="quiz" style="margin-top: 53px;">
             <h2 style="font-weight: 800;">FIND YOUR PRODUCT!</h2>
             <div class="quiz-wrapper">
@@ -233,7 +257,6 @@
 
         <section class="products-showcase">
             <h2 style="font-weight: 800;">OUR PRODUCTS</h2>
-
             <div class="products-grid">
                 <div class="product-card">
                     <img src="./2.webp" class="img-glow" width="1024" height="1024" alt="Cranberry Dairies"
@@ -242,8 +265,8 @@
                     <h4>Cranberry</h4>
                     <div class="rating">★★★★★ 4.9</div>
                     <button class="btn-buy"
-                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">
-                        BUY NOW</button>
+                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">BUY
+                        NOW</button>
                 </div>
 
                 <div class="product-card">
@@ -253,8 +276,8 @@
                     <h4>Strawberry</h4>
                     <div class="rating">★★★★★ 4.8</div>
                     <button class="btn-buy"
-                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">
-                        BUY NOW</button>
+                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">BUY
+                        NOW</button>
                 </div>
 
                 <div class="product-card">
@@ -264,8 +287,8 @@
                     <h4>Raspberry</h4>
                     <div class="rating">★★★★★ 5.0</div>
                     <button class="btn-buy"
-                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">
-                        BUY NOW</button>
+                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">BUY
+                        NOW</button>
                 </div>
 
                 <div class="product-card">
@@ -276,107 +299,172 @@
                     <h4>Musli</h4>
                     <div class="rating">★★★★☆ 3.9</div>
                     <button class="btn-buy"
-                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">
-                        BUY NOW</button>
+                        onclick="alert('ACESTA ESTE UN WEBSITE DEMONSTRATIV! NU SE POT TRIMITE COMENZI!')">BUY
+                        NOW</button>
                 </div>
             </div>
         </section>
 
 
+        <section id="recipe-bowl" class="container my-5">
+            <div class="card bg-light text-dark border border-info rounded-4 shadow-lg mx-auto" style="max-width: 720px;">
+                <div class="card-body p-4 text-center">
+                    <span class="badge bg-info text-dark text-uppercase mb-2 px-3 py-2">Recipe of the Month</span>
+                    <h3 class="fw-bold mb-2">2-MINUTE MORNING BOWL</h3>
+                    <p class="text-dark text-center mb-3">Mix Dairies Berries Musli with fresh blueberries, chia seeds, and mountain honey.
+                    </p>
+                    <button class="btn btn-outline-info btn-sm fw-bold px-3" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#nutritionBox">
+                        SHOW NUTRITION FACTS
+                    </button>
+                    <div class="collapse show mt-3" id="nutritionBox">
+                        <div class="row row-cols-2 row-cols-sm-4 g-2 text-center bg-light p-3 rounded border border-secondary">
+                            <div class="col">
+                                <div class="fw-bold text-info fs-5">185 kcal</div>
+                                <small>Energy</small>
+                            </div>
+                            <div class="col">
+                                <div class="fw-bold text-info fs-5">9.5 g</div>
+                                <small>Protein</small>
+                            </div>
+                            <div class="col">
+                                <div class="fw-bold text-info fs-5">0 g</div>
+                                <small>Added Sugar</small>
+                            </div>
+                            <div class="col">
+                                <div class="fw-bold text-info fs-5">100%</div>
+                                <small>Organic Fruit</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="flavor-poll" class="container my-5">
+            <div class="card bg-light text-dark border border-info rounded-4 shadow-lg mx-auto" style="max-width: 720px;">
+                <div class="card-body p-4 text-center">
+                    <span class="badge bg-warning text-dark text-uppercase mb-2 px-3 py-2">Subscriber Poll</span>
+                    <h3 class="fw-bold mb-1">VOTE OUR NEXT DRONE FLAVOR!</h3>
+                    <p class="text-dark text-center small mb-4">Click on the flavor you want to see in next month's edition:</p>
+        
+                    <div class="d-grid gap-2 col-md-9 mx-auto mb-3">
+                        <button type="button"
+                            class="btn btn-outline-dark d-flex justify-content-between align-items-center px-3 py-2"
+                            onclick="document.getElementById('pollResults').classList.remove('d-none')">
+                            <span>🫐 Wild Blueberry &amp; Honey</span>
+                            <span class="badge bg-info text-white">Vote</span>
+                        </button>
+                        <button type="button"
+                            class="btn btn-outline-dark d-flex justify-content-between align-items-center px-3 py-2"
+                            onclick="document.getElementById('pollResults').classList.remove('d-none')">
+                            <span>🥭 Tropical Mango &amp; Chia</span>
+                            <span class="badge bg-info text-white">Vote</span>
+                        </button>
+                        <button type="button"
+                            class="btn btn-outline-dark d-flex justify-content-between align-items-center px-3 py-2"
+                            onclick="document.getElementById('pollResults').classList.remove('d-none')">
+                            <span>🍇 Forest Blackberry &amp; Oats</span>
+                            <span class="badge bg-info text-white">Vote</span>
+                        </button>
+                    </div>
+        
+                    <div id="pollResults" class="d-none text-start mt-4 pt-3 border-top border-secondary">
+                        <p class="text-info fw-bold small mb-3">Thank you for voting! Live subscriber standings:</p>
+                        <div class="d-flex justify-content-between small"><span>🫐 Wild Blueberry &amp;
+                                Honey</span><span>52%</span></div>
+                        <div class="progress mb-2" style="height: 8px;">
+                            <div class="progress-bar bg-info" style="width: 52%"></div>
+                        </div>
+        
+                        <div class="d-flex justify-content-between small"><span>🥭 Tropical Mango &amp;
+                                Chia</span><span>31%</span></div>
+                        <div class="progress mb-2" style="height: 8px;">
+                            <div class="progress-bar bg-warning" style="width: 31%"></div>
+                        </div>
+        
+                        <div class="d-flex justify-content-between small"><span>🍇 Forest Blackberry &amp;
+                                Oats</span><span>17%</span></div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-success" style="width: 17%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="py-5">
             <div class="container">
                 <h2 class="text-center mb-5 fw-bold">HAPPY LITTLE TASTERS</h2>
-
-                <div id="kidsCarousel" class="carousel carousel-dark slide shadow-lg p-4 rounded-4"
-                    data-bs-ride="carousel" style="background-color: azure;">
-                    <!-- Indicatori -->
+                <div id="kidsCarousel" class="carousel carousel-dark slide shadow-lg p-4 rounded-4" data-bs-ride="carousel"
+                    style="background-color: azure;">
                     <div class="carousel-indicators">
                         <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="0" class="active"
                             aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="3"
-                            aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#kidsCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
                     </div>
-
+        
                     <div class="carousel-inner text-center pb-5">
-
-                        <!-- Copil 1: Băiețel (Căpșuni) - 5 Stele -->
                         <div class="carousel-item active">
-                            <img src="./child-1.webp" class="rounded-circle mb-3 border border-3 border-primary"
-                                alt="Leo" fetchpriority="high" width="100" height="100"
+                            <img src="./child-1.webp" class="rounded-circle mb-3 border border-3 border-primary" alt="Leo"
+                                fetchpriority="high" width="100" height="100"
                                 style="width: 125px; height: 125px; object-fit: cover;">
                             <div class="px-lg-5">
                                 <i class="fw-bold">Leo, 11 years old</i>
-                                <p class="text-warning mb-2" aria-label="Rating: 5 stele din 5">★★★★★</p>
-                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">
-                                    "The Dairies Berries-Strawberry is a game-changer! You can actually taste the real
-                                    fruit in every spoonful. It's my favorite breakfast ever!"
-                                </p>
+                                <p class="text-warning mb-2">★★★★★</p>
+                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">"The Dairies
+                                    Berries-Strawberry is a game-changer! You can actually taste the real fruit in every
+                                    spoonful. It's my favorite breakfast ever!"</p>
                             </div>
                         </div>
-
-                        <!-- Copil 2: Fetiță (Zmeură) - 5 Stele -->
+        
                         <div class="carousel-item">
-                            <img src="./child-2.webp" class="rounded-circle mb-3 border border-3 border-danger"
-                                alt="Mia" loading="lazy" width="100" height="100"
-                                style="width: 125px; height: 125px; object-fit: cover;">
+                            <img src="./child-2.webp" class="rounded-circle mb-3 border border-3 border-danger" alt="Mia"
+                                loading="lazy" width="100" height="100" style="width: 125px; height: 125px; object-fit: cover;">
                             <div class="px-lg-5">
                                 <i class="fw-bold">Mia, 10 years old</i>
-                                <p class="text-warning mb-2" aria-label="Rating: 5 stele din 5">★★★★★</p>
-                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">
-                                    "I love the Daries Berries-Raspberries! It's like a treasure hunt finding the fruit
-                                    inside. It's the yummiest snack I've ever had after gym class."
-                                </p>
+                                <p class="text-warning mb-2">★★★★★</p>
+                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">"I love the Dairies
+                                    Berries-Raspberry! It's like a treasure hunt finding the fruit inside. It's the yummiest
+                                    snack I've ever had after gym class."</p>
                             </div>
                         </div>
-
-                        <!-- Copil 3: Băiețel (Musli) - 4 Stele -->
+        
                         <div class="carousel-item">
-                            <img src="./child-3.webp" class="rounded-circle mb-3 border border-3 border-success"
-                                alt="Toby" loading="lazy" width="100" height="100"
-                                style="width: 125px; height: 125px; object-fit: cover;">
+                            <img src="./child-3.webp" class="rounded-circle mb-3 border border-3 border-success" alt="Toby"
+                                loading="lazy" width="100" height="100" style="width: 125px; height: 125px; object-fit: cover;">
                             <div class="px-lg-5">
                                 <i class="fw-bold">Toby, 12 years old</i>
-                                <p class="text-warning mb-2" aria-label="Rating: 5 stele din 5">★★★★★</p>
-                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">
-                                    "I really love the crunchy Dairies Berries-Musli mix! It gives me so much energy for
-                                    my soccer games. I wish the portion was even bigger!"
-                                </p>
+                                <p class="text-warning mb-2">★★★★★</p>
+                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">"I really love the crunchy
+                                    Dairies Berries-Musli mix! It gives me so much energy for my soccer games. I wish the
+                                    portion was even bigger!"</p>
                             </div>
                         </div>
-
-                        <!-- Copil 4: Fetiță (Merișoare) - 4 Stele -->
+        
                         <div class="carousel-item">
                             <img src="./child-4.webp" class="rounded-circle mb-3 border border-3 border-info" alt="Hana"
-                                loading="lazy" width="100" height="100"
-                                style="width: 125px; height: 124px; object-fit: cover;">
+                                loading="lazy" width="100" height="100" style="width: 125px; height: 124px; object-fit: cover;">
                             <div class="px-lg-5">
                                 <i class="fw-bold">Hana, 11 years old</i>
-                                <p class="text-warning mb-2" aria-label="Rating: 5 stele din 5">★★★★<span
-                                        class="text-secondary">★</span></p>
-                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">
-                                    "The Dairies Berries-Cranberry flavor is so unique and fresh! I love that it's not
-                                    too sweet. It's almost perfect, I just want more toppings!"
-                                </p>
+                                <p class="text-warning mb-2">★★★★<span class="text-secondary">★</span></p>
+                                <p class="fst-italic text-muted mx-auto" style="max-width: 600px;">"The Dairies
+                                    Berries-Cranberry flavor is so unique and fresh! I love that it's not too sweet. It's almost
+                                    perfect, I just want more toppings!"</p>
                             </div>
                         </div>
-
                     </div>
-
-                    <!-- Butoane Navigare -->
-                    <!-- Buton Prev -->
-                    <button class="carousel-control-prev" type="button" data-bs-target="#kidsCarousel"
-                        data-bs-slide="prev" aria-label="Previous slide">
+        
+                    <button class="carousel-control-prev" type="button" data-bs-target="#kidsCarousel" data-bs-slide="prev"
+                        aria-label="Previous slide">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
-
-                    <!-- Buton Next -->
-                    <button class="carousel-control-next" type="button" data-bs-target="#kidsCarousel"
-                        data-bs-slide="next" aria-label="Next slide">
+                    <button class="carousel-control-next" type="button" data-bs-target="#kidsCarousel" data-bs-slide="next"
+                        aria-label="Next slide">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
@@ -384,133 +472,141 @@
             </div>
         </section>
 
+        <!-- ==================== NEWSLETTER UNSUBSCRIBE BAR ==================== -->
+    <div class="text-center py-3">
+        <a href="#" class="text-body-secondary small"
+            onclick="event.preventDefault(); alert('ACESTA ESTE UN WEBSITE DEMO!');">UNSUBSCRIBE</a>
+    </div>
+
+
+        </main>
 
 
 
-    </main>
-
-    <footer style="background-color: transparent !important; margin-top: 35px;">
-        <!-- SOCIAL MEDIA PICTOGRAMS-->
-        <div class="col-sm-12">
-            <!-- MY LINKEDIN ACCOUNT LINK -->
-            <div class="linkedin-container">
-                <a href="https://www.linkedin.com/in/cristian-t-664193210/" target="_blank" rel="noopener noreferrer"
-                    class="animated-linkedin-btn" aria-label="Vizitează profilul meu LinkedIn">
-                    <div class="btn-content">
-                        <img src="./my-photo.webp" alt="My photo" class="my-image">
-                        <div class="text-group">
-                            <small class="btn-title">CRISTIAN T PROFILE</small>
+        <footer style="background-color: transparent !important; margin-top: 35px;">
+            <!-- SOCIAL MEDIA PICTOGRAMS-->
+            <div class="col-sm-12">
+                <!-- MY LINKEDIN ACCOUNT LINK -->
+                <div class="linkedin-container">
+                    <a href="https://www.linkedin.com/in/cristian-t-664193210/" target="_blank"
+                        rel="noopener noreferrer" class="animated-linkedin-btn"
+                        aria-label="Vizitează profilul meu LinkedIn">
+                        <div class="btn-content">
+                            <img src="./my-photo.webp" alt="My photo" class="my-image">
+                            <div class="text-group">
+                                <small class="btn-title">CRISTIAN T PROFILE</small>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="#0077b5">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
                         </div>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
-                            fill="#0077b5">
-                            <path
-                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                    </div>
-                </a>
+                    </a>
+                </div>
+                <!-- CALL TO ACTION SVG TEXT - START-->
+                <div style="width: 287px; margin: auto;">
+                    <svg viewBox="0 0 450 60"
+                        style="width: 100%; overflow: visible; font-weight: 800; font-size: 1.7rem;">
+                        <symbol id="profile-text">
+                            <text text-anchor="middle" x="50%" y="50%" dy=".1em">
+                                Passionate about digital tech!
+                            </text>
+                        </symbol>
+                        <!-- CULOARE FUNDAL TEXT -->
+                        <use xlink:href="#profile-text" fill="cyan"></use>
+                        <!-- CULOARE CONTUR TEXT ANIMAT -->
+                        <use xlink:href="#profile-text" class="text-animation"></use>
+                    </svg>
+                </div>
+                <!-- MY LINKEDIN ACCOUNT LINK & CTA SVG TEXT - END-->
             </div>
-            <!-- CALL TO ACTION SVG TEXT - START-->
-            <div style="width: 287px; margin: auto;">
-                <svg viewBox="0 0 450 60" style="width: 100%; overflow: visible; font-weight: 800; font-size: 1.7rem;">
-                    <symbol id="profile-text">
-                        <text text-anchor="middle" x="50%" y="50%" dy=".1em">
-                            Passionate about digital tech!
-                        </text>
-                    </symbol>
-                    <!-- CULOARE FUNDAL TEXT -->
-                    <use xlink:href="#profile-text" fill="cyan"></use>
-                    <!-- CULOARE CONTUR TEXT ANIMAT -->
-                    <use xlink:href="#profile-text" class="text-animation"></use>
-                </svg>
-            </div>
-            <!-- MY LINKEDIN ACCOUNT LINK & CTA SVG TEXT - END-->
-        </div>
 
-        <!-- INFO PORTOFOLIU-->
-
-        <section>
             <!-- INFO PORTOFOLIU-->
-            <div class="col-12 text-center">
 
-                <small>&copy; 2026 DAIRIES BERRIES PROJECT</small><br>
-                ✓ Audit Lighthouse:<br>
-                Performance: 98 | Accesibility: 100 | Best practices: 100 | SEO: 100<br>
-                <small>Built with HTML, CSS & JavaScript technologies</small><br>
-                <small>Serviciile si produsele expuse sunt fictive!
-                </small>
-            </div>
-        </section><br>
-        <!-- INFO MY PORTFOLIO-->
+            <section>
+                <!-- INFO PORTOFOLIU-->
+                <div class="col-12 text-center">
 
-    </footer>
+                    <small>&copy; 2026 DAIRIES BERRIES PROJECT</small><br>
+                    ✓ Audit Lighthouse:<br>
+                    Performance: 98 | Accesibility: 100 | Best practices: 100 | SEO: 100<br>
+                    <small>Built with HTML, CSS & JavaScript technologies</small><br>
+                    <small>Serviciile si produsele expuse sunt fictive!
+                    </small>
+                </div>
+            </section><br>
+            <!-- INFO MY PORTFOLIO-->
 
-    <script>
-        // COUNTERS
-        const counters = document.querySelectorAll('.counter');
-        const speed = 170;
-        const runCounter = (counter) => {
-            // Resetăm textul la 0 înainte de a începe
-            counter.innerText = '0';
-            const updateCount = () => {
-                const target = +counter.getAttribute('data-target');
-                const count = +counter.innerText;
-                const inc = target / speed;
+        </footer>
 
-                // Verificăm dacă elementul mai are clasa 'is-animating' 
-                // (pentru a putea opri animația dacă iese din vizor)
-                if (!counter.classList.contains('is-animating')) return;
+        <script>
+            // COUNTERS
+            const counters = document.querySelectorAll('.counter');
+            const speed = 170;
+            const runCounter = (counter) => {
+                // Resetăm textul la 0 înainte de a începe
+                counter.innerText = '0';
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
 
-                if (count < target) {
-                    counter.innerText = Math.ceil(count + inc);
-                    setTimeout(updateCount, 1);
-                } else {
-                    counter.innerText = target;
-                }
+                    // Verificăm dacă elementul mai are clasa 'is-animating' 
+                    // (pentru a putea opri animația dacă iese din vizor)
+                    if (!counter.classList.contains('is-animating')) return;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                counter.classList.add('is-animating');
+                updateCount();
             };
-            counter.classList.add('is-animating');
-            updateCount();
-        };
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    // Pornim animația
-                    runCounter(entry.target);
-                } else {
-                    // Când iese din vizor:
-                    // 1. Resetăm textul la 0
-                    entry.target.innerText = '0';
-                    // 2. Scoatem clasa pentru a opri orice setTimeout care încă rulează
-                    entry.target.classList.remove('is-animating');
-                }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Pornim animația
+                        runCounter(entry.target);
+                    } else {
+                        // Când iese din vizor:
+                        // 1. Resetăm textul la 0
+                        entry.target.innerText = '0';
+                        // 2. Scoatem clasa pentru a opri orice setTimeout care încă rulează
+                        entry.target.classList.remove('is-animating');
+                    }
+                });
+            }, { threshold: 0.5 });
+            counters.forEach(counter => {
+                observer.observe(counter);
             });
-        }, { threshold: 0.5 });
-        counters.forEach(counter => {
-            observer.observe(counter);
-        });
 
-    </script>
-    <script>
-        // DAIRIES BERRIES QUIZ
-        function selectJuice(element, flavor) {
-            const resultSpan = document.getElementById('juiceResult');
-            const buttons = document.querySelectorAll('.quiz-btn');
-            // Resetăm starea butoanelor
-            buttons.forEach(btn => btn.classList.remove('active'));
-            // Activăm butonul apăsat
-            element.classList.add('active');
-            // Efect de tranziție pentru text
-            resultSpan.classList.remove('show');
-            setTimeout(() => {
-                resultSpan.innerText = "Dairies Berries - " + flavor;
-                resultSpan.classList.add('show');
+        </script>
+        <script>
+            // DAIRIES BERRIES QUIZ
+            function selectJuice(element, flavor) {
+                const resultSpan = document.getElementById('juiceResult');
+                const buttons = document.querySelectorAll('.quiz-btn');
+                // Resetăm starea butoanelor
+                buttons.forEach(btn => btn.classList.remove('active'));
+                // Activăm butonul apăsat
+                element.classList.add('active');
+                // Efect de tranziție pentru text
+                resultSpan.classList.remove('show');
+                setTimeout(() => {
+                    resultSpan.innerText = "Dairies Berries - " + flavor;
+                    resultSpan.classList.add('show');
 
-            }, 170);
+                }, 170);
 
-        }
-    </script>
+            }
+        </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
 </body>
 
 </html>
