@@ -529,7 +529,7 @@ small {
 /* ZONA DE RĂSPUNS (Zero Jumping Effect) */
 .result-area {
     margin-top: 8px;
-    margin-bottom: 17px;
+    margin-bottom: 14px;
     height: 71px;
     display: flex;
     align-items: center;
