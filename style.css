@@ -468,14 +468,14 @@ small {
 
 .quiz-wrapper {
     width: 90%;
-    max-width: 440px;
+    max-width: 530px;
     aspect-ratio: 1 / 1;
     margin: 8px auto;
     background: url('child-quiz.webp') center / cover no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 8px;
+    padding: 1px;
     box-sizing: border-box;
     overflow: hidden;
 }
@@ -486,8 +486,7 @@ small {
     font-weight: 800;
     text-align: center;
     margin: 50% auto 0 auto;
-    padding-top: 1px;
-    padding-bottom: 3px;
+    padding-bottom: 17px;
     font-size: clamp(1rem, 3.5vw, 1.2rem);
     width: 100%;
 }
@@ -531,7 +530,7 @@ small {
 .result-area {
     margin-top: 8px;
     margin-bottom: 17px;
-    height: 44px;
+    height: 71px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -543,9 +542,9 @@ small {
     color: #f30005;
     background-color: transparent;
     font-weight: bold;
-    text-shadow: 1px 1px 1.7px black;
+    text-shadow: 1px 1px 1px black;
     font-size: clamp(1.2rem, 3.5vw, 1.4rem);
-    line-height: 1.1;
+    line-height: 1.2;
     opacity: 0;
     transition: opacity 0.3s ease;
     white-space: nowrap;
@@ -666,7 +665,6 @@ small {
     background: springgreen !important;
     box-shadow: 0 0 10px rgba(255, 0, 255, 0.5);
 }
-
 
 /* ============================================================
    6. CARUSEL TESTIMONIALE
